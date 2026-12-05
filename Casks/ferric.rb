@@ -1,9 +1,9 @@
 cask "ferric" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.19.2"
-  sha256 arm:   "fe892ee236717639da05f235cfa1774a633a325e655131b5a0cd6a35c78ed543",
-         intel: "124f806fdf385ab9eaf58ee7ce4f7617baaae7e7bc6392c4751de4f408ebfe63"
+  version "0.19.3"
+  sha256 arm:   "8d64f8544b0314e4d211139678277cb79413988d33dac0f0de60a8db651860c2",
+         intel: "6b20000560d6f7b72569d4d845e65adad49ffd536b53f98ce1149c87db7b3178"
 
   url "https://github.com/debsahu/ferric/releases/download/v#{version}/ferric-v#{version}-macos-#{arch}.dmg"
   name "FERRIC"
@@ -22,7 +22,7 @@ cask "ferric" do
 
   caveats <<~EOS
     FERRIC.app is ad-hoc signed (not Apple-notarized). If macOS Gatekeeper blocks first launch,
-    install with `--no-quarantine` or remove the quarantine attribute once:
+    remove the quarantine attribute once:
       xattr -dr com.apple.quarantine /Applications/FERRIC.app
   EOS
 end
