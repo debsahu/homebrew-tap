@@ -1,9 +1,9 @@
 cask "ferric" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.20.1"
-  sha256 arm:   "9bb3ef7d6449df2da546ecb175c54468b4929b1088899b1afda8a2a96f597182",
-         intel: "f92d20c27d740a784dcc21d7de759bab86728bebff9c3d6769c1762263a293fd"
+  version "0.20.2"
+  sha256 arm:   "8027a647bdf9f84203d558f7bbb844c1b52dc8017ac7e4ba6fcc470cc8f875e6",
+         intel: "9a28b8d022f463a03ac1dfc316515b757cb158092357a46dc1d559bad3e06bfd"
 
   url "https://github.com/debsahu/ferric/releases/download/v#{version}/ferric-v#{version}-macos-#{arch}.dmg"
   name "FERRIC"
