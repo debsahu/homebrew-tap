@@ -1,25 +1,25 @@
 class Ferric < Formula
   desc "Open-source Rust + WebGPU NMR resonance assignment, dynamics & chemometrics CLI"
   homepage "https://debsahu.github.io/ferric/"
-  version "0.20.2"
+  version "0.20.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/debsahu/ferric/releases/download/v#{version}/ferric-v#{version}-macos-arm64.tar.gz"
-      sha256 "2397b14271c09aef7add58af996495307512be6bcf483de0de99f2f486996970"
+      sha256 "3785cb493b57c256951995980fa410bb93c93126cd5b4af1b5a8251de2425c54"
     end
 
     on_intel do
       url "https://github.com/debsahu/ferric/releases/download/v#{version}/ferric-v#{version}-macos-x86_64.tar.gz"
-      sha256 "1f34b313a61516646665046c1c46e5698b993a779e5052cef3321942d2e61474"
+      sha256 "1e87b7dff2bfdbbc11d9633882f26765ada308ba53c426d1f341f36c3163f4a5"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/debsahu/ferric/releases/download/v#{version}/ferric-v#{version}-linux-x86_64.tar.gz"
-      sha256 "2aeddf891c5f3397295be2c00b9939e11b906c645f53a152788556b7868c49d9"
+      sha256 "9599db6d238f916e4baf6cdba943b2fc1c62e0905b8a13c1a4c9bec31f52f547"
     end
   end
 
